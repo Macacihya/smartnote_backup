@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartNote - Platform Notulen Digital Modern</title>
+    <meta name="description"
+        content="SmartNote adalah platform notulen digital terbaik untuk organisasi dan komunitas. Buat, kelola, dan bagikan notulen rapat dengan mudah dan efisien.">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="landing/css/style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-journal-text me-2"></i>SmartNote
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto me-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Fitur</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#how-it-works">Cara Kerja</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Tentang Kami</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Kontak</a>
+                    </li>
+                </ul>
+                <a href="login.php" class="btn btn-primary btn-cta" target="_blank">
+                    <i class="bi bi-box-arrow-in-right"></i> Masuk
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6 hero-content">
+                    <h1 class="hero-title animate-fade-up delay-1">
+                        Kelola Notulen Rapat dengan <span class="text-gradient">Lebih Cerdas</span>
+                    </h1>
+                    <p class="hero-subtitle animate-fade-up delay-2">
+                        SmartNote membantu tim Anda mencatat, mengorganisir, dan membagikan hasil rapat dengan mudah.
+                        Tingkatkan produktivitas dan kolaborasi tim Anda sekarang.
+                    </p>
+                    <div class="hero-buttons animate-fade-up delay-3">
+                        <a href="login.php" class="btn btn-primary btn-lg" target="_blank">
+                            <i class="bi bi-rocket-takeoff me-2"></i>Masuk Sekarang
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 hero-image-col">
+                    <div class="hero-image-wrapper animate-float">
+                        <div class="hero-image-card">
+                            <div class="card-header-mock">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="card-body-mock">
+                                <div class="mock-title"></div>
+                                <div class="mock-line"></div>
+                                <div class="mock-line short"></div>
+                                <div class="mock-checklist">
+                                    <div class="check-item"><i class="bi bi-check-circle-fill text-success"></i> Data
+                                        Rapat</div>
+                                    <div class="check-item"><i class="bi bi-check-circle-fill text-success"></i>
+                                        Hasil Notulen</div>
+                                    <div class="check-item"><i class="bi bi-check-circle-fill text-success"></i>
+                                        Lampiran File</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-1">
+                            <i class="bi bi-shield-check"></i> Arsip Aman
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <i class="bi bi-people"></i> Akses Peserta
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">Fitur Unggulan</span>
+                <h2 class="section-title">Solusi Lengkap <span class="text-gradient">Manajemen Rapat</span></h2>
+                <p class="section-subtitle">Semua tool yang Anda butuhkan dalam satu platform</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-archive"></i>
+                        </div>
+                        <h3 class="feature-title">Arsip Notulen Digital</h3>
+                        <p class="feature-desc">Simpan seluruh catatan hasil rapat Anda dalam satu wadah digital yang
+                            aman, rapi, dan mudah diakses kembali kapan saja.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon icon-orange">
+                            <i class="bi bi-paperclip"></i>
+                        </div>
+                        <h3 class="feature-title">Multi-Lampiran</h3>
+                        <p class="feature-desc">Catat hasil rapat dan lampirkan berbagai dokumen pendukung (PDF, Doc,
+                            Gambar) dengan judul yang jelas.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon icon-cyan">
+                            <i class="bi bi-people-fill"></i>
+                        </div>
+                        <h3 class="feature-title">Akses Peserta</h3>
+                        <p class="feature-desc">Peserta dapat login untuk melihat riwayat rapat, membaca notulen, dan
+                            mengunduh lampiran secara mandiri.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-section" id="how-it-works">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">Cara Kerja</span>
+                <h2 class="section-title">Alur Kerja <span class="text-gradient">Sederhana</span></h2>
+                <p class="section-subtitle">Tiga langkah mudah menggunakan SmartNote</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="step-card">
+                        <div class="step-number">01</div>
+                        <div class="step-icon">
+                            <i class="bi bi-person-workspace"></i>
+                        </div>
+                        <h3 class="step-title">Notulis Mengelola</h3>
+                        <p class="step-desc">Notulis login untuk menambah data peserta dan mengelola akses pengguna yang
+                            akan menerima hasil notulen.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="step-card">
+                        <div class="step-number">02</div>
+                        <div class="step-icon">
+                            <i class="bi bi-file-earmark-diff"></i>
+                        </div>
+                        <h3 class="step-title">Input Notulen</h3>
+                        <p class="step-desc">Saat rapat selesai, notulis menginput hasil notulen dan mengupload file
+                            lampiran yang diperlukan.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="step-card">
+                        <div class="step-number">03</div>
+                        <div class="step-icon">
+                            <i class="bi bi-person-check"></i>
+                        </div>
+                        <h3 class="step-title">Peserta Mengakses</h3>
+                        <p class="step-desc">Peserta login ke akun mereka untuk melihat detail rapat dan mengunduh
+                            materi yang dibagikan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-badge">Tentang Kami</span>
+                <h2 class="section-title">Tim <span class="text-gradient">Alpha Tech</span></h2>
+            </div>
+
+            <div class="row align-items-center g-5">
+                <!-- Text Content (Left) -->
+                <div class="col-lg-6 order-2 order-lg-1">
+                    <div class="about-content animate-fade-up">
+                        <h3 class="h2 mb-4">Membangun Solusi <span class="text-gradient">Inovatif</span></h3>
+
+                        <div class="about-desc mb-5">
+                            <p class="mb-3">Kami adalah mahasiswa/i <strong>Politeknik Negeri Batam</strong> yang
+                                memiliki semangat untuk menciptakan solusi digital yang inovatif dan bermanfaat.</p>
+                            <p>Melalui proyek ini, kami berkolaborasi untuk menghadirkan platform notulen digital yang
+                                fungsional dan mudah digunakan.</p>
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <!-- Image Content (Right) -->
+                <div class="col-lg-6 order-1 order-lg-2">
+                    <div class="team-photo-wrapper animate-fade-up delay-2 mx-auto">
+                        <img src="landing/images/team/tim.jpeg" alt="Tim Alpha Tech" class="team-photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <span class="section-badge">Hubungi Kami</span>
+                    <h2 class="section-title">Ada Pertanyaan? <span class="text-gradient">Kami Siap Membantu</span></h2>
+                    <p class="contact-desc">Tim kami siap menjawab pertanyaan Anda dan membantu menemukan solusi terbaik
+                        untuk kebutuhan tim Anda.</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
+                            <div class="contact-detail">
+                                <h4>Email</h4>
+                                <a href="mailto:alphatecha13@gmail.com">alphatecha13@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="bi bi-whatsapp"></i></div>
+                            <div class="contact-detail">
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/6281371254173" target="_blank">+62 813-7125-4173</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                            <div class="contact-detail">
+                                <h4>Lokasi</h4>
+                                <span>Batam, Indonesia</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" action="assets/php/process.php" method="POST">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Nama Lengkap</label>
+                                <input type="text" class="form-control" id="name" name="name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" name="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subjek</label>
+                                <select class="form-select" id="subject" name="subject" required>
+                                    <option value="">Pilih subjek...</option>
+                                    <option value="login_issue">Kendala Login/Akses</option>
+                                    <option value="upload_issue">Masalah Upload Lampiran</option>
+                                    <option value="bug_report">Laporan Bug Website</option>
+                                    <option value="feature_request">Usulan Fitur Baru</option>
+                                    <option value="general">Pertanyaan Umum</option>
+                                </select>
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="form-label">Pesan</label>
+                                <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg w-100">
+                                <i class="bi bi-send me-2"></i>Kirim Pesan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-6 col-md-6">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">
+                            <i class="bi bi-journal-text me-2"></i>SmartNote
+                        </a>
+                        <p class="footer-desc">Platform notulen digital modern untuk tim yang produktif. Buat, kelola,
+                            dan bagikan notulen dengan mudah.</p>
+                        <div class="footer-social">
+                            <a href="https://www.youtube.com/@AlphaTech-IF1A3" class="social-link"><i
+                                    class="bi bi-youtube"></i></a>
+                            <a href="https://www.instagram.com/smart_note_if1a3/" class="social-link"><i
+                                    class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Produk</h4>
+                    <ul class="footer-links">
+                        <li><a href="#features">Fitur</a></li>
+                        <li><a href="#how-it-works">Cara Kerja</a></li>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SmartNote. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/6281371254173" class="whatsapp-float" target="_blank">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="bi bi-chevron-up"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="successToast" class="toast" role="alert">
+            <div class="toast-header">
+                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                <strong class="me-auto">Sukses</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body">
+                Pesan Anda berhasil dikirim!
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="landing/js/script.js"></script>
+</body>
+
+</html>
